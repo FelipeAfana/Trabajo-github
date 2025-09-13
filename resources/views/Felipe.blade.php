@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Perfil — Felipe Afanador</title>
   <style>
+    /* === ESTILOS GENERALES === */
     :root{
       --bg:#0f1724;
       --card:#0b1220;
@@ -54,6 +55,7 @@
 <body>
   <div class="container">
     
+    <!-- === CABECERA === -->
     <header class="card">
       <div class="avatar">FA</div>
       <div style="flex:1">
@@ -70,6 +72,7 @@
       </div>
     </header>
 
+    <!-- === DATOS PERSONALES === -->
     <aside class="card left">
       <div>
         <div class="section-title"><h2>Datos personales</h2></div>
@@ -83,12 +86,14 @@
         <div style="font-size:14px;color:var(--muted)">Mi familia materna nació y se crió en Bogotá; mi familia paterna es de Bucaramanga.</div>
       </div>
 
-     } <div>
+      <!-- === ¿QUÉ HAGO? === -->
+      <div>
         <div class="section-title"><h2>Resumen</h2></div>
         <div class="muted">¿Qué hago?</div>
         <div style="font-weight:600">Estudio Ingeniería de Sistemas en la UNAB (5 semestres). En mis ratos libres investigo y estudio desarrollo de videojuegos.</div>
       </div>
 
+      <!-- === METAS === -->
       <div>
         <div class="section-title"><h2>Metas</h2></div>
         <ul style="margin:0;padding-left:18px;color:var(--muted)">
@@ -97,11 +102,18 @@
           <li>Desarrollar y gestionar modelos de análisis de datos en el ejercicio profesional.</li>
         </ul>
       </div>
+
+      <!-- === EXPERIENCIAS LABORALES === -->
+      <div>
+        <div class="section-title"><h2>Experiencias laborales</h2></div>
+        <div class="muted">Ninguna</div>
+      </div>
     </aside>
 
+    <!-- === SECCIONES PRINCIPALES (NIÑEZ, ADOLESCENCIA, ETC.) === -->
     <main class="card main">
 
-      
+      <!-- NIÑEZ -->
       <section>
         <div class="section-title"><h2>Niñez</h2></div>
         <div class="timeline">
@@ -112,7 +124,7 @@
         </div>
       </section>
 
-      
+      <!-- ADOLESCENCIA -->
       <section>
         <div class="section-title"><h2>Adolescencia</h2></div>
         <div class="timeline">
@@ -123,7 +135,7 @@
         </div>
       </section>
 
-      
+      <!-- EDUCACIÓN ACTUAL Y ACTIVIDADES -->
       <section>
         <div class="section-title"><h2>Educación actual y actividades</h2></div>
         <div class="row">
@@ -141,7 +153,7 @@
         </div>
       </section>
 
-     
+      <!-- PLANES Y METAS CONCRETAS -->
       <section>
         <div class="section-title"><h2>Planes y metas concretas</h2></div>
         <div class="timeline">
@@ -158,9 +170,8 @@
 
     </main>
 
-    
+    <!-- === PIE DE PÁGINA === -->
     <footer class="muted">Diseñado con ♥ — perfil simple en HTML5</footer>
   </div>
 </body>
 </html>
-
