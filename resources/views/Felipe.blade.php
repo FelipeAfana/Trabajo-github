@@ -145,6 +145,7 @@
       <section>
         <div class="section-title"><h2>Academia</h2></div>
         <p>San Pedro</p>
+        <p>UNAB</p>
       </section>
 
 
