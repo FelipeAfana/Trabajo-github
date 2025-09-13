@@ -87,12 +87,16 @@
       </div>
 
      
-      
+      <div>
+        <div class="section-title"><h2>Resumen</h2></div>
+        <div class="muted">¿Qué hago?</div>
+        <div style="font-weight:600">Estudio Ingeniería de Sistemas en la UNAB (5 semestres). En mis ratos libres investigo y estudio desarrollo de videojuegos.</div>
+      </div>
 
 
     <main class="card main">
 
-  
+      
       <section>
         <div class="section-title"><h2>Niñez</h2></div>
         <div class="timeline">
@@ -103,7 +107,7 @@
         </div>
       </section>
 
- 
+      
       <section>
         <div class="section-title"><h2>Adolescencia</h2></div>
         <div class="timeline">
@@ -113,6 +117,26 @@
           </div>
         </div>
       </section>
+
+
+      <section>
+        <div class="section-title"><h2>Educación actual y actividades</h2></div>
+        <div class="row">
+          <div class="col">
+            <p class="muted">Actualmente:</p>
+            <p>Estudio Ingeniería de Sistemas en la Universidad Autónoma de Bucaramanga (UNAB), cursando el quinto semestre. Paralelamente dedico tiempo a la investigación y a aprender sobre desarrollo de videojuegos y análisis de datos.</p>
+          </div>
+          <div class="col">
+            <div class="stats">
+              <div class="stat"><strong>5°</strong><span>Semestre</span></div>
+              <div class="stat"><strong>UNAB</strong><span>Universidad</span></div>
+              <div class="stat"><strong>Videojuegos</strong><span>Interés</span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+     
 
     
 </body>
