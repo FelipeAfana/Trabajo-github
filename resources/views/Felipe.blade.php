@@ -117,8 +117,7 @@
           </div>
         </div>
       </section>
-
-
+      
       <section>
         <div class="section-title"><h2>Educación actual y actividades</h2></div>
         <div class="row">
@@ -136,8 +135,25 @@
         </div>
       </section>
 
-     
+      
+      <section>
+        <div class="section-title"><h2>Planes y metas concretas</h2></div>
+        <div class="timeline">
+          <div class="event">
+            <h3>Intercambio internacional</h3>
+            <p>Meta próxima: realizar un intercambio internacional el siguiente semestre para adquirir experiencia internacional y complementar mi formación.</p>
+          </div>
+          <div class="event">
+            <h3>Trayectoria profesional</h3>
+            <p>Quiero graduarme y ejercer la profesión centrado en la creación y manejo de modelos de análisis de datos, con un enfoque aplicado a videojuegos o productos digitales.</p>
+          </div>
+        </div>
+      </section>
 
-    
+    </main>
+
+   
+    <footer class="muted">Diseñado con ♥ — perfil simple en HTML5</footer>
+  </div>
 </body>
 </html>
