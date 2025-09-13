@@ -89,10 +89,10 @@
      
       
 
-    <!-- === SECCIONES PRINCIPALES (NIÑEZ, ADOLESCENCIA, ETC.) === -->
+
     <main class="card main">
 
-      <!-- NIÑEZ -->
+  
       <section>
         <div class="section-title"><h2>Niñez</h2></div>
         <div class="timeline">
@@ -103,6 +103,17 @@
         </div>
       </section>
 
-     
+ 
+      <section>
+        <div class="section-title"><h2>Adolescencia</h2></div>
+        <div class="timeline">
+          <div class="event">
+            <h3>San Pedro Claver — Formación secundaria</h3>
+            <p>Tuve una adolescencia tranquila y amorosa, estudiando en el Colegio San Pedro Claver. Estos años me prepararon para ingresar a la UNAB.</p>
+          </div>
+        </div>
+      </section>
+
+    
 </body>
 </html>
