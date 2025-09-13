@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Perfil — Felipe Afanador</title>
   <style>
-    
+  
     :root{
       --bg:#0f1724;
       --card:#0b1220;
@@ -55,13 +55,16 @@
 <body>
   <div class="container">
     
-    
+   
     <header class="card">
       <div class="avatar">FA</div>
       <div style="flex:1">
         <h1>Felipe Afanador</h1>
         <div class="subtitle">Estudiante de Ingeniería de Sistemas — UNAB</div>
-        
+        <nav>
+          <div class="pill">Interés: Desarrollo de videojuegos</div>
+          <div class="pill">Meta: Intercambio internacional</div>
+        </nav>
       </div>
       <div style="text-align:right">
         <div class="muted">Semestre</div>
@@ -69,7 +72,7 @@
       </div>
     </header>
 
-
+    
     <aside class="card left">
       <div>
         <div class="section-title"><h2>Datos personales</h2></div>
@@ -80,9 +83,26 @@
         <div class="muted">Lugar de nacimiento</div>
         <div style="font-weight:600">Bucaramanga — Hospital La Comuneros</div>
         <div class="muted" style="margin-top:6px">Antecedentes familiares</div>
-        <div style="font-size:14px;color:var(--muted)">Mi familia materna nació y se crió en Bogotá, mi familia paterna es de Bucaramanga.</div>
+        <div style="font-size:14px;color:var(--muted)">Mi familia materna nació y se crió en Bogotá; mi familia paterna es de Bucaramanga.</div>
       </div>
 
+     
       
+
+    <!-- === SECCIONES PRINCIPALES (NIÑEZ, ADOLESCENCIA, ETC.) === -->
+    <main class="card main">
+
+      <!-- NIÑEZ -->
+      <section>
+        <div class="section-title"><h2>Niñez</h2></div>
+        <div class="timeline">
+          <div class="event">
+            <h3>Vida temprana en Bucaramanga</h3>
+            <p>Toda mi niñez la viví en Bucaramanga junto a mi familia paterna. Estudié en el FCUIS, donde dieron forma a mis primeros intereses académicos y sociales.</p>
+          </div>
+        </div>
+      </section>
+
+     
 </body>
 </html>
