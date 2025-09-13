@@ -4,7 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Perfil — Felipe Afanador</title>
+  
   <style>
+    
     :root{
       --bg:#0f1724;
       --card:#0b1220;
@@ -50,6 +52,7 @@
     footer{grid-column:1 / -1;margin-top:8px;text-align:center;color:var(--muted);font-size:13px}
     @media (max-width:880px){.container{grid-template-columns:1fr;padding:0 8px}}
   </style>
+  
 </head>
 <body>
   <div class="container">
@@ -141,7 +144,19 @@
         </div>
       </section>
 
-     
+     <section>
+        <div class="section-title"><h2>Habilidades</h2></div>
+        <ul style="margin:0;padding-left:18px;color:var(--muted)">
+          <li>Python</li>
+          <li>JavaScript</li>
+          <li>HTML5</li>
+          <li>Java</li>
+          <li>Maya</li>
+          <li>Unity</li>
+          <li>C#</li>
+        </ul>
+      </section>
+
       <section>
         <div class="section-title"><h2>Planes y metas concretas</h2></div>
         <div class="timeline">
