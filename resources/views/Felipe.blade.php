@@ -5,7 +5,6 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Perfil — Felipe Afanador</title>
   <style>
-  
     :root{
       --bg:#0f1724;
       --card:#0b1220;
@@ -55,7 +54,6 @@
 <body>
   <div class="container">
     
-   
     <header class="card">
       <div class="avatar">FA</div>
       <div style="flex:1">
@@ -72,7 +70,6 @@
       </div>
     </header>
 
-    
     <aside class="card left">
       <div>
         <div class="section-title"><h2>Datos personales</h2></div>
@@ -86,13 +83,21 @@
         <div style="font-size:14px;color:var(--muted)">Mi familia materna nació y se crió en Bogotá; mi familia paterna es de Bucaramanga.</div>
       </div>
 
-     
-      <div>
+     } <div>
         <div class="section-title"><h2>Resumen</h2></div>
         <div class="muted">¿Qué hago?</div>
         <div style="font-weight:600">Estudio Ingeniería de Sistemas en la UNAB (5 semestres). En mis ratos libres investigo y estudio desarrollo de videojuegos.</div>
       </div>
 
+      <div>
+        <div class="section-title"><h2>Metas</h2></div>
+        <ul style="margin:0;padding-left:18px;color:var(--muted)">
+          <li>Hacer un intercambio internacional el próximo semestre.</li>
+          <li>Graduarme de la UNAB.</li>
+          <li>Desarrollar y gestionar modelos de análisis de datos en el ejercicio profesional.</li>
+        </ul>
+      </div>
+    </aside>
 
     <main class="card main">
 
@@ -117,6 +122,7 @@
           </div>
         </div>
       </section>
+
       
       <section>
         <div class="section-title"><h2>Educación actual y actividades</h2></div>
@@ -135,7 +141,7 @@
         </div>
       </section>
 
-      
+     
       <section>
         <div class="section-title"><h2>Planes y metas concretas</h2></div>
         <div class="timeline">
@@ -152,8 +158,9 @@
 
     </main>
 
-   
+    
     <footer class="muted">Diseñado con ♥ — perfil simple en HTML5</footer>
   </div>
 </body>
 </html>
+
